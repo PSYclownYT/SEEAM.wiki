@@ -36,11 +36,11 @@ description.txt is the description of your app
 
 ### Generating Installable Thingy
 ##### With pipreqs:
-```powershell
+```bash
   pipreqs "/path/to/your/app"
 ```
 ##### With clean install or venv
-```powershell
+```bash
 pip3 freeze > requirements.txt
 #this puts EVERYTHING pip has installed into requirements.txt
 ```
